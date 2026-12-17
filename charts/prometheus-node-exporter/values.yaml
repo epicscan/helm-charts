@@ -176,7 +176,7 @@ service:
 # ingress only on service.port or custom policy
 # no egress permitted
 networkPolicy:
-  enabled: false
+  enabled: true
 
   # ingress:
   # - {}
@@ -396,15 +396,15 @@ rbac:
 endpoints: []
 
 # Expose the service to the host network
-hostNetwork: true
+hostNetwork: false
 
 # hostUsers should be `true` or `~` if hostNetwork is true
 # for more information on the limitations of hostUsers
 # see https://kubernetes.io/docs/concepts/workloads/pods/user-namespaces/#limitations
-hostUsers: ~
+hostUsers: false
 
 # Share the host process ID namespace
-hostPID: true
+hostPID: false
 
 # Share the host ipc namespace
 hostIPC: false
